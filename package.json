@@ -19,7 +19,7 @@
     "type": "git",
     "url": "git+https://github.com/sthirion/insomnia-mfa"
   },
-  "license": "ISC",
+  "license": "MIT",
   "insomnia": {
     "name": "totp",
     "displayName": "TOTP Plugin",

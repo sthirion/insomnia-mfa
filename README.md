@@ -16,3 +16,7 @@ The MFA TOTP Generator uses the MFA secret to generate the time-based one time t
 In order to generate and use the 6 digit MFA TOTP in your request, cllck Control + Space and type 'MFA TOTP'  The default environment MFA Secret variable used is `MFA_SECRET`, but can be changed by selecting the `MFA Secret` gear icon and select the environment variable name in the drop down.
 
 ![](./img/template-tag-mfa-totp.png)  
+
+## License
+
+[MIT](LICENSE)
